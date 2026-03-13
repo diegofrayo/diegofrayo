@@ -1,5 +1,6 @@
 # 👋 Welcome 
 
 - 👤  I'm <ins>**Diego Rayo**</ins> | **[diegofrayo.dev](https://diegofrayo.dev)**
-- 👨‍💻  I'm a <ins>**Software Developer**</ins> | Focused on Web Development with JavaScript, TypeScript, React, Node.js
-- 🏢  Currently working as a <ins>**freelancer**</ins> on a <ins>**crypto**</ins> project
+- 👨‍💻  I'm a <ins>**Software Developer**</ins> | Focused on Web Development with JavaScript, TypeScript, React, Node.js | Over 7 years of experience
+- 🏢  Currently working on a <ins>**crypto**</ins> project | Part-time position
+- 🔍  Looking for a <ins>**full-time**</ins> position
